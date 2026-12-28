@@ -33,3 +33,7 @@ README.md
 
 ## Responsible scraping
 This is a learning example for a designated practice site. Do not use it to bypass authentication, CAPTCHAs, access controls, or rate limits, and do not collect personal or sensitive information.
+
+## Notebook and interview preparation
+- **Jupyter notebook:** `notebooks/01_web_scraping.ipynb`
+- **Interview / viva questions:** `docs/INTERVIEW_QA.md`
