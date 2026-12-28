@@ -10,7 +10,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
+      - name: Install dependencies
+        run: pip install -r requirements.txt
       - name: Compile Python source
-        run: python -m compileall -q src
+        run: python -m compileall -q src tests
+      - name: Run offline unit tests
+        run: python -m unittest discover -s tests -v
       - name: Validate notebook JSON
         run: python -c "import json, pathlib; [json.loads(p.read_text(encoding='utf-8')) for p in pathlib.Path('notebooks').glob('*.ipynb')]; print('Notebook JSON valid')"
