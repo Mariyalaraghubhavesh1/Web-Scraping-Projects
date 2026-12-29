@@ -1,5 +1,7 @@
 # Web Scraping Projects — Quotes to Scrape
 
+[![Python project checks](https://github.com/Mariyalaraghubhavesh1/Web-Scraping-Projects/actions/workflows/python-checks.yml/badge.svg)](https://github.com/Mariyalaraghubhavesh1/Web-Scraping-Projects/actions/workflows/python-checks.yml) · [Scraper source](src/scrape_quotes.py) · [Notebook](notebooks/01_web_scraping.ipynb) · [Tests](tests/test_scraper.py) · [Interview Q&A](docs/INTERVIEW_QA.md)
+
 A reproducible Python web-scraping portfolio project that extracts quote text, author names and tags from [Quotes to Scrape](https://quotes.toscrape.com/), an educational practice website. The workflow demonstrates HTTP requests, HTML parsing, pagination, data cleaning, and CSV/JSON export.
 
 **Author:** Mariyala Raghubhavesh  
@@ -57,3 +59,8 @@ Open [the notebook in Google Colab](https://colab.research.google.com/github/Mar
 This example targets a designated scraping practice site. Review terms and robots guidance before scraping other sites. Do not bypass authentication, CAPTCHAs, access controls or rate limits, and do not collect personal or sensitive information. The parser relies on the site's HTML structure, which may change.
 
 **Validation note:** Automated tests use local sample HTML and do not claim a successful live scrape or fabricated dataset statistics. Live output is produced only when the command is run with network access.
+
+
+## Portfolio overview
+
+Explore the complete four-project Data Science portfolio in the [central project index](https://github.com/Mariyalaraghubhavesh1/Exploratory-Data-Analysis/blob/main/PORTFOLIO.md).
